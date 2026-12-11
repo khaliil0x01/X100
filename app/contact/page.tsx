@@ -18,11 +18,12 @@ export default function ContactPage() {
        {/* Hero Section */}
       <section className="relative h-[50vh] w-full">
         <Image
-          src="/new zealand/new-zealand-17.jpg?height=800&width=1920"
-          alt="Contact X100"
+          src="/moh/mountains-canon.jpg"
+          alt="Contact MOH PRODUCTION"
           fill
           priority
-          className="object-cover"
+          sizes="100vw"
+          className="object-cover object-[center_22%]"
         />
         <div className="absolute inset-0 bg-black/50" />
         <motion.div
