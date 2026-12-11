@@ -74,7 +74,7 @@ const cards = [
     id: 2,
     content: <SkeletonTwo />,
     className: "col-span-1",
-    thumbnail: "/moh/street-portrait.jpg",
+    thumbnail: "/Urban Portraits/urban-portraits-1.jpg",
   },
   {
     id: 3,

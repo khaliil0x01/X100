@@ -11,12 +11,11 @@ export default function AboutPage() {
       {/* Hero Section */}
       <section className="relative h-[50vh] w-full">
         <Image
-          src="/moh/silhouette.jpg"
-          alt="About MOH PRODUCTION"
+          src="/Iceland/iceland-7.jpg?height=800&width=1920"
+          alt="About X100"
           fill
           priority
-          sizes="100vw"
-          className="object-cover object-[center_36%]"
+          className="object-cover"
         />
         <div className="absolute inset-0 bg-black/50" />
         <motion.div
@@ -42,11 +41,10 @@ export default function AboutPage() {
             viewport={{ once: true }}
           >
             <Image
-              src="/moh/portrait-main.jpg"
-              alt="Portrait of photographer Khalil Mokran"
+              src="/Iceland/iceland-12.jpg?height=1200&width=800"
+              alt="Photographer portrait"
               fill
-              sizes="(max-width: 768px) 100vw, 50vw"
-              className="object-cover object-top"
+              className="object-cover"
             />
           </motion.div>
           <motion.div
