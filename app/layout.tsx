@@ -13,8 +13,22 @@ const inter = Inter({
 })
 
 export const metadata: Metadata = {
-  title: "X100 | Next.js Theme for Photographers",
-  description: "A Next.js portfolio for professional photographers, designed to flawlessly showcase powerful visual stories.",
+  title: "MOH PRODUCTION",
+  description: "MOH PRODUCTION - Art in one click. Photography portfolio by Khalil Mokran showcasing powerful visual stories.",
+  applicationName: "MOH PRODUCTION",
+  openGraph: {
+    title: "MOH PRODUCTION",
+    description: "MOH PRODUCTION - Art in one click. Photography portfolio by Khalil Mokran.",
+    siteName: "MOH PRODUCTION",
+    images: ["/moh/portrait-main.jpg"],
+    type: "website",
+  },
+  twitter: {
+    card: "summary_large_image",
+    title: "MOH PRODUCTION",
+    description: "MOH PRODUCTION - Art in one click.",
+    images: ["/moh/portrait-main.jpg"],
+  },
   // Set initial theme-color meta tag for iOS Safari
   themeColor: [
     { media: '(prefers-color-scheme: light)', color: '#ffffff' },
