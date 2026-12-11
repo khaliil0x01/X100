@@ -15,19 +15,28 @@ const IMAGES = [
   "/Iceland/cover.jpg",
 ]
 
+const MOH_HERO_IMAGES = [
+  { src: "/moh/portrait-main.jpg", alt: "Khalil Mokran taking a mirror portrait with his phone", position: "object-[center_42%]" },
+  { src: "/moh/silhouette.jpg", alt: "Silhouette portrait against a bright white backdrop", position: "object-center" },
+  { src: "/moh/camera-mirror.jpg", alt: "Photographer holding a Nikon camera in a dark room", position: "object-center" },
+  { src: "/moh/mountains-canon.jpg", alt: "Photographer with a Canon camera in front of mountains", position: "object-[center_30%]" },
+  { src: "/moh/street-portrait.jpg", alt: "Street portrait in a black outfit with a tree bokeh background", position: "object-[center_30%]" },
+]
+
 export function HeroGalleryScroll() {
   return (
     <ContainerScroll className="h-[350vh]">
       <BentoGrid className="sticky left-0 top-0 z-0 h-screen w-full p-4">
-        {IMAGES.map((imageUrl, index) => (
+        {MOH_HERO_IMAGES.map((image, index) => (
           <BentoCell
-            key={index}
+            key={image.src}
             className="overflow-hidden rounded-3xl shadow-xl"
           >
             <img
-              className="size-full object-cover object-center"
-              src={imageUrl}
-              alt=""
+              className={`size-full object-cover ${image.position}`}
+              src={image.src}
+              alt={image.alt}
+              fetchPriority={index === 0 ? "high" : undefined}
             />
           </BentoCell>
         ))}
@@ -40,7 +49,7 @@ export function HeroGalleryScroll() {
           animate={{ opacity: 1, y: 0 }}
           transition={{ duration: 0.6, delay: 0.3 }}
         >
-          X100
+          MOH PRODUCTION
         </motion.h1>
         <motion.p
           className="my-6 max-w-xl text-primary "

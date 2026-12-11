@@ -51,9 +51,10 @@ export default function Home() {
             viewport={{ once: true }}
           >
             <Image
-              src="/Morocco/morocco-9.webp?height=1000&width=800"
-              alt="Photographer at work"
+              src="/moh/camera-mirror.jpg"
+              alt="Photographer at work holding a Nikon camera"
               fill
+              sizes="(max-width: 768px) 100vw, 50vw"
               className="object-cover"
             />
           </motion.div>
